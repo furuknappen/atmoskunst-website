@@ -1,17 +1,19 @@
 .OpeninghoursSection{
    /* background-color: var(--secondColor2);  */
    background-color: var(--secondColor4);
-   padding: 1rem 5rem;
+   padding: 2rem 2rem;
    border-radius: 8px;
    display: flex;
    flex-direction: column;
    justify-content: center;
    align-items: center;
-   color:white
+   color:white;
+  position:relative;
 }
 
 .OpeninghoursSection h2{
-  color:white
+  color:white;
+ 
 }
 
 .weeksContainer{
@@ -38,6 +40,19 @@
   margin-bottom: 0.6rem;
 } 
 
+.bold{
+ font-weight: 700 ;
+
+}
+.treeSvg{
+  position:absolute;  right: -0.5rem;
+  bottom:1rem;
+}
+.st0{
+  fill:rgb(45, 143, 45)
+}
+.st1{fill:rgb(245, 193, 72)}
+
 
 @media (min-width: 768px) {
   .weeksContainer{
@@ -46,6 +61,13 @@
   gap: 3rem;
   margin-bottom: 2rem;
 
+}
+.OpeninghoursSection{
+     padding: 2rem 4rem;
+
+}
+.treeSvg{
+ right: 0.5rem;
 }
 
 }
