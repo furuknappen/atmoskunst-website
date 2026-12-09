@@ -49,7 +49,7 @@ function ChristmasOpeningHours() {
         </div>
       </div> */}
       <p className='p'>
-        <span className='bold'>Mandag-lørdag: </span>10:00 - 20:00
+        <span className='bold'>Mandag 14. - lørdag 19.: </span>10:00 - 20:00
       </p>
       <p className='p'>
         <span className='bold'>Søndag 6., 13. og 20. desember:</span> 14:00 - 18:00

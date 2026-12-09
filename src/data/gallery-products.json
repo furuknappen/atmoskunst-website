@@ -56,7 +56,15 @@
     "img": "IMG_6788.jpg",
     "objectPosition": "center center"
   },
-
+  {
+    "id": 7,
+    "title": "Glass Ornament",
+    "artist": "Jordan Smith",
+    "category": "glass",
+    "span": "tall",
+    "img": "IMG_7764.jpg",
+    "objectPosition": "center center"
+  },
   {
     "id": 8,
     "title": "Fire parfymer på rekke",
@@ -115,7 +123,15 @@
     "transform": "scale(1)",
     "objectPosition": "center center"
   },
-
+  {
+    "id": 14,
+    "title": "Barnetøfler",
+    "artist": "Silje Heitman",
+    "category": "Tekstil",
+    "span": "normal",
+    "img": "IMG_7742.jpg",
+    "objectPosition": "center center"
+  },
   {
     "id": 15,
     "title": "Stort ovalt fat",
@@ -141,6 +157,15 @@
     "category": "Smykker",
     "span": "normal",
     "img": "IMG_6305.jpg",
+    "objectPosition": "center center"
+  },
+    {
+    "id": 18.5,
+    "title": "Glass Ornament",
+    "artist": "Jordan Smith",
+    "category": "Glass",
+    "span": "normal",
+    "img": "IMG_7774.jpg",
     "objectPosition": "center center"
   },
   {
@@ -281,6 +306,15 @@
     "transform": "scale(1)",
     "objectPosition": "center center"
   },
+    {
+    "id": 33,
+    "title": "Glass vase",
+    "artist": "Jordan Smith",
+    "category": "glass",
+    "span": "nirmal",
+    "img": "IMG_7802.jpg",
+    "objectPosition": "center center"
+  },
   {
     "id": 34,
     "title": "Blomsterglass med telysholder",
@@ -319,7 +353,15 @@
     "img": "IMG_6801.jpg",
     "objectPosition": "center center"
   },
-
+  {
+    "id": 37.5,
+    "title": "Veske",
+    "artist": "Silje Heitman",
+    "category": "Tekstil",
+    "span": "wide",
+    "img": "IMG_7785.jpg",
+    "objectPosition": "center center"
+  },
   {
     "id": 38,
     "title": "Svart glassfugl",
@@ -327,6 +369,15 @@
     "category": "Glass",
     "span": "normal",
     "img": "IMG_6525.jpg",
+    "objectPosition": "center center"
+  },
+    {
+    "id": 38.5,
+    "title": "Glass vase",
+    "artist": "Jordan Smith",
+    "category": "Glass",
+    "span": "tall",
+    "img": "IMG_7737.jpg",
     "objectPosition": "center center"
   },
   {
